@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artist Search</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h2>Artist Search</h2>
+        </div>
+    </header>
+
+    <main>
+        <form class="search-bar" id="search-form">
+            <button type="submit" id="search-icon" aria-label="Search">
+                <img src="/static/images/search_icon.png" alt="search">
+            </button>
+            <input type="text" id="artist-input" placeholder="Please enter an artist name" required>
+            <button type="button" id="clear-icon" aria-label="Clear">
+                <img src="/static/images/clear_icon.png" alt="clear">
+            </button>
+        </form>
+      
+        <div id="loading-search">
+            <img src="/static/images/loading.gif" alt="Loading...">
+        </div>
+        <div id="results"></div>
+        <div id="zero-results"></div>
+        <div id="loading-artist">
+            <img src="/static/images/loading.gif" alt="Loading...">
+        </div>
+
+        <div id="artist-details"></div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <a href="https://www.artsy.net" target="_self">
+                Powered by <img src="/static/images/artsy_logo.svg" alt="Artsy Logo">  Artsy
+            </a>
+        </div>
+    </footer>
+
+
+<script src="/static/script.js"></script>
+</body>
+
+</html>
